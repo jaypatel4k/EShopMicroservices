@@ -1,11 +1,40 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36518.9 d17.14
+VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{7AC9F851-8552-44AA-915E-D201230447CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalog.API", "Services\Catalog\Catalog.API\Catalog.API.csproj", "{D2353BA1-DB35-45F9-9BF2-6AE1C6AF435E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BuildingBlocks", "BuildingBlocks", "{E656DEF0-A286-460C-8DCD-9EDC07DF6E62}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildingBolcks", "BuildingBlocks\BuildingBolcks\BuildingBolcks.csproj", "{0CE0B290-046B-4C12-9CEC-48B86B0510A8}"
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2353BA1-DB35-45F9-9BF2-6AE1C6AF435E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2353BA1-DB35-45F9-9BF2-6AE1C6AF435E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2353BA1-DB35-45F9-9BF2-6AE1C6AF435E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2353BA1-DB35-45F9-9BF2-6AE1C6AF435E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CE0B290-046B-4C12-9CEC-48B86B0510A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CE0B290-046B-4C12-9CEC-48B86B0510A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CE0B290-046B-4C12-9CEC-48B86B0510A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CE0B290-046B-4C12-9CEC-48B86B0510A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7AC9F851-8552-44AA-915E-D201230447CC} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{D2353BA1-DB35-45F9-9BF2-6AE1C6AF435E} = {7AC9F851-8552-44AA-915E-D201230447CC}
+		{0CE0B290-046B-4C12-9CEC-48B86B0510A8} = {E656DEF0-A286-460C-8DCD-9EDC07DF6E62}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {0E8E2234-76F8-48C7-8DA3-64B6D828F22E}
