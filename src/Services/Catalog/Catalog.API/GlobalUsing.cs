@@ -5,4 +5,9 @@ global using BuildingBolcks.CQRS;
 global using Catalog.API.Models;
 global using Marten;
 global using Catalog.API.Exceptions;
-
+global using FluentValidation;
+global using BuildingBolcks.Behaviors;
+global using BuildingBolcks.Exceptions.Handler;
+global using BuildingBolcks.Exceptions;
+global using Marten.Schema;
+global using Marten.Pagination;
