@@ -1,0 +1,10 @@
+﻿global using Basket.API.Models;
+global using Carter;
+global using Mapster;
+global using MediatR;
+global using Marten;
+global using BuildingBolcks.CQRS;
+global using FluentValidation;
+global using BuildingBolcks.Behaviors;
+global using Basket.API.Exceptions;
+global using Basket.API.Data;
