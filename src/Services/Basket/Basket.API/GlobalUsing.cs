@@ -8,3 +8,6 @@ global using FluentValidation;
 global using BuildingBolcks.Behaviors;
 global using Basket.API.Exceptions;
 global using Basket.API.Data;
+global using BuildingBolcks.Exceptions.Handler;
+global using HealthChecks.UI.Client;
+global using Microsoft.AspNetCore.Diagnostics.HealthChecks;
